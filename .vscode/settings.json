@@ -1,0 +1,23 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.import.maven.enabled": true,
+  "java.maven.downloadSources": true,
+  "java.eclipse.downloadSources": true,
+  "java.server.launchMode": "Standard",
+  "java.jdt.ls.java.home": "C:\\Program Files\\Java\\jdk-21",
+  "java.jdt.ls.vmargs": "-DwatchParentProcess=false -javaagent:C:\\Users\\HP\\.m2\\repository\\org\\projectlombok\\lombok\\1.18.36\\lombok-1.18.36.jar",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-21",
+      "path": "C:\\Program Files\\Java\\jdk-21",
+      "default": true
+    }
+  ],
+  "java.compile.nullAnalysis.mode": "automatic",
+  "npm.packageManager": "npm",
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/target": true,
+    "**/dist": true
+  }
+}

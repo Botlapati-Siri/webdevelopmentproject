@@ -1,0 +1,21 @@
+# Java build output
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.*
+*.local
